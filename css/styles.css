@@ -1,0 +1,99 @@
+:root{
+    --primario: #396000;
+    --secundario: #e4c63f;
+    --fondo: #e8824f;
+    --texto: #000000;
+    --subtitulo: #FA3518;
+    --blanco: #FFFFFF;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    min-height: 100px;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+}
+header{
+    background-color: var(--primario);
+    color: var(--blanco);
+    padding: 20px;
+    text-align: center;
+}
+h1{
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px var(--secundario);
+}
+.nav-bar{
+    background-color: var(--secundario);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 5px;
+    box-shadow: 0 4px 15px var(--primario);
+}
+.nav-enlace{
+    color: var(--blanco);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 400;
+    padding: 10px 20px;
+    background-color: var(transparent);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.nav-enlace:hover{
+    transform: scale(1.1);
+    border-bottom-color: var(--blanco);
+}
+aside, details, table{
+    margin: 20px auto;
+    padding: 20px;
+    background-color: var(--blanco);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px var(--primario);
+    transition: 0.3s;
+}
+aside:hover, details:hover, table:hover{
+    transform: scale(1.02);
+}
+h2{
+    text-align: center;
+    text-decoration: underline;
+}
+.contenido{
+    color: var(--texto);
+    text-align: justify;
+    padding: 30px;
+    background-color: var(--secundario);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px var(--primario);
+}
+#Contededor-Principal{
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.figura-de-la-imagen{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    opacity: 0.9;
+    filter: brightness(0.9);
+    transition: 0.3s;
+}
+summary{
+    cursor: pointer;
+}
+footer{
+    text-align: center;
+    padding: 20px;
+}
