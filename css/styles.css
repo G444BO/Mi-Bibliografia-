@@ -24,6 +24,12 @@ header{
     color: var(--blanco);
     padding: 20px;
     text-align: center;
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1rem;
+}
 }
 h1{
     text-transform: uppercase;
@@ -43,18 +49,19 @@ h1{
     text-decoration: none;
     margin: 0 15px;
     font-weight: 400;
-    padding: 10px 20px;
-    background-color: var(transparent);
+    padding: 0.5em 0.5em;
+    background-color: var(--transparent);
     cursor: pointer;
     transition: 0.3s;
+    border-bottom: 2mm solid var(--secundario);
 }
 .nav-enlace:hover{
     transform: scale(1.1);
     border-bottom-color: var(--blanco);
 }
 aside, details, table{
-    margin: 20px auto;
-    padding: 20px;
+    margin: 3vh auto;
+    padding: 0.5in;
     background-color: var(--blanco);
     border-radius: 10px;
     box-shadow: 0 4px 15px var(--primario);
@@ -82,10 +89,10 @@ h2{
     margin: 0 auto;
 }
 .figura-de-la-imagen{
-    width: 200px;
-    height: 200px;
+    width: 15vmin;
+    height: 15vmin;
     object-fit: cover;
-    border-radius: 10px;
+    border-radius: 15%;
     opacity: 0.9;
     filter: brightness(0.9);
     transition: 0.3s;
@@ -95,5 +102,5 @@ summary{
 }
 footer{
     text-align: center;
-    padding: 20px;
+    padding: 2vmax;
 }
